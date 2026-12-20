@@ -2,4 +2,4 @@
 <br>
 this is my first project 
 <br>
-author:tanishq
+author:tanishq singhania 
